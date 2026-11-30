@@ -19,7 +19,6 @@ Actualmente estoy estudiando Desarrollo de Aplicaciones Web y trabajando en proy
 
 **Bases de datos**
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 
 **Herramientas**
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
@@ -29,10 +28,11 @@ Actualmente estoy estudiando Desarrollo de Aplicaciones Web y trabajando en proy
 ---
 
 ### 🚀 Proyectos destacados
-
-- 🔐 Azurac - Sistema de protección y seguridad para servidores Linux.
-- 🛒 Store Catalog - Aplicación de gestión de productos con Docker y PostgreSQL.
-- 🌐 Proyectos de desarrollo web con PHP, JavaScript y Node.js.
+- PartyBet: Una pagina web de apuestas con puntos de la propia pagina web en la que amigos pueden apostar esos puntos con cosas q van pasando durante la noche, para recuperar puntos hay q hacer misiones creadas por los participantes de la sala, las apuestas y las validaciones de las misiones las cierran y  acceptan los usuarios de la sala 
+- BarQr: Una carta de una bar a la que se le pueden realizar pedidos, cada mesa tiene su propio qr con un enlace cifrado, tambien tiene una ia a la que preguntar cosas sobre la carta
+- ComputerAcces: Un programa en python que pilla los comandos q pongo en una pagina web y los ejecuta en los equipos con windows que tengan el programa en ejecucion
+- ComputerClean: Un programa en hash que limpia los archivos temporales del ordenador
+  
 
 ---
 
